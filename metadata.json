@@ -1,0 +1,6 @@
+{
+  "name": "ofsp_ce Legal",
+  "description": "Specialised legal counsel across business, criminal, and family law with experienced trial attorneys and 24/7 client support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
